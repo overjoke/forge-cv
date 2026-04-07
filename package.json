@@ -1,0 +1,19 @@
+{
+  "name": "cv-forge",
+  "version": "1.0.0",
+  "description": "CV reformatter powered by Claude AI",
+  "scripts": {
+    "dev": "npx netlify-cli dev",
+    "build": "echo 'No build step needed'",
+    "start": "npx netlify-cli dev"
+  },
+  "dependencies": {
+    "docx": "^9.6.1",
+    "mammoth": "^1.8.0",
+    "pdf-parse": "^1.1.1",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
